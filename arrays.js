@@ -34,7 +34,11 @@ var tom = {
     email: 'tom@boisecodeworks.com',
     title: 'instructor'
 };
-
+const full = [ jake, matt, tony, andrew, tom ];
+console.log(full);
 
 // 3. Woops after adding all of those people to the same contacts list you realized you need a list just the instructors.
 // create a new variable named instructors and populate it using the contacts array.
+const instructors = full.filter(person => person.title === 'instructor');
+console.log(instructors);
+

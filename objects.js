@@ -5,6 +5,12 @@ var me = {
     'age': 29,
     'hair color': 'brown'
 };
+me.name = "Martin Javier Bronzino";
+me.age = 25;
+me['hair color']= 'brown';
 
 
 // 2. Iterate over the object to console.log the property or key names
+for(const prop in me){
+    console.log(me[prop]);
+}

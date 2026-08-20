@@ -59,6 +59,13 @@ var crayola1990 = [
 	'Antique Brass'
 ];
 
+const CrayolaNewArray = [...crayola1990].map(color => color.toLowerCase().replace(/\s+/g, '-'));
+
+for(let i = 0; i < crayola1990.length; i++){
+	crayola1990[i] = crayola1990[i].toLowerCase().replace(/\s+/g, '-');
+}
+console.log(crayola1990);
+
 //Create a loop that will iterate over each item in the array and then use the String methods to modify the value at the current position in the array
 
 /***** HINTS *******
